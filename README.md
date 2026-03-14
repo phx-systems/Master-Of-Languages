@@ -68,9 +68,8 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ---
 
-## Contact / Follow the Journey
+## Follow the Journey
 
-You can follow my progress here:
+You can follow my journey from right here!
 
-- GitHub: [@yourusername](https://github.com/yourusername)  
-- Twitter: [@yourhandle](https://twitter.com/yourhandle) (optional)
+

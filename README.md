@@ -27,12 +27,13 @@ Follow along as I explore systems, functional, scripting, and web languages, and
 
 ## How to Run a Pong Implementation
 
-Each folder contains a language-specific Pong. Example for Python:
+Each folder contains a language-specific Pong
+(Replace {lang} with langauge name):
 
-    cd Python
-    python pong.py
+    cd {lang}
+    pong-{lang}.py
 
-Check the folder README for language-specific instructions for other languages.
+*Specific instructions located at the top of every file*
 
 ---
 

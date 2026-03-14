@@ -1,9 +1,9 @@
 # Master-Of-Languages
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/yourusername/Master-Of-Languages?style=social)](https://github.com/yourusername/Master-Of-Languages/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/yourusername/Master-Of-Languages?style=social)](https://github.com/yourusername/Master-Of-Languages/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/yourusername/Master-Of-Languages)](https://github.com/yourusername/Master-Of-Languages/issues)
-[![GitHub license](https://img.shields.io/github/license/yourusername/Master-Of-Languages)](LICENSE)
+[![GitHub Repo stars](https://img.shields.io/github/stars/phx-systems/Master-Of-Languages?style=social)](https://github.com/yourusername/Master-Of-Languages/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/phx-systems/Master-Of-Languages?style=social)](https://github.com/yourusername/Master-Of-Languages/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/phx-systems/Master-Of-Languages)](https://github.com/yourusername/Master-Of-Languages/issues)
+[![GitHub license](https://img.shields.io/github/license/phx-systems/Master-Of-Languages)](LICENSE)
 
 ---
 
